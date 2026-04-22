@@ -1,4 +1,4 @@
-# AskVigil - a Scam Detector website app.
+# Iteration 1: AskVigil - a Scam Detector website app.
 
 Welcome to AskVigil by SleepUnderflow. We are using a containerized Python stack. This means if it runs on your laptop in Docker, it **will** work on the Oracle server. You must have docker desktop running to run the code. Saving a file will automatically reload the code, you only need to run `docker-compose up --build` if you changed the structure, like a library requirement in requirements.txt.
 
